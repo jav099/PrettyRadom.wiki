@@ -1,1 +1,1 @@
-[[images/storyMap.png]]
+![](https://github.com/jav099/PrettyRadom/blob/main/images/storyMap.png)
