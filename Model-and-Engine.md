@@ -1,2 +1,1 @@
-Story Map:
-![story map](https://imgur.com/a/kLpaOOV)
+[[images/storyMap.png]]
